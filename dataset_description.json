@@ -1,0 +1,24 @@
+{
+  "Name": "Eyeblink Artifact Dry EEG Datasets",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Gabriella Tamburro",
+    "dbsphd@gmail.com",
+    "silvia.comani@fastwebnet.it",
+    "jens.haueisen@tu-ilmenau.de",
+    "patrique.fiedler@tu-ilmenau.de"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.5537293.v1",
+      "URL": "https://figshare.com/articles/dataset/Eyeblink_Artifact_Dry_EEG_Datasets/5537293/1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://figshare.com/articles/dataset/Eyeblink_Artifact_Dry_EEG_Datasets/5537293/1"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
