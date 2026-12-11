@@ -5,6 +5,7 @@
   "License": "CC-BY-4.0",
   "Authors": [
     "Gabriella Tamburro",
+    "David B. Stone",
     "Silvia Comani",
     "Jens Haueisen",
     "Patrique Fiedler"
@@ -20,7 +21,7 @@
     "https://doi.org/10.7717/peerj.4380",
     "https://figshare.com/articles/dataset/Eyeblink_Artifact_Dry_EEG_Datasets/5537293/1"
   ],
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "EthicsApprovals": [
     "The Comitato Etico per la Ricerca Biomedica of the University \"G. d'Annunzio\" of Chieti-Pescara (Italy) approved to carry out the study within its facilities (Ethical Application Ref. n. 10-21/05/2015). All participants gave their written informed consent prior to participation in the study."

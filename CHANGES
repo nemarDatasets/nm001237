@@ -1,3 +1,7 @@
+1.0.3 2026-12-11
+  - Restore all 5 DataCite creators (Gabriella Tamburro, David B. Stone, Silvia Comani, Jens Haueisen, Patrique Fiedler) in dataset_description.json Authors, .nemar/metadata.json authors, and README Citation and contact (replacing email addresses).
+  - Clarify BrainVision float32 output format in README Citation section (removing 'or BDF') and bump Version to 1.0.3.
+
 1.0.2 2026-12-11
   - Add root CC-BY-4.0 LICENSE and .gitattributes keeping metadata and NeuralReport files in regular Git.
   - Replace email strings in Authors with creator names (Tamburro, Comani, Haueisen, Fiedler) and pin SourceDatasets Version (1).

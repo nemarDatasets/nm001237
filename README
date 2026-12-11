@@ -10,7 +10,7 @@ This BIDS-EEG dataset contains 12 recordings from 12 subject labels, 0.89 h of d
 
 ## Citation and contact
 
-Gabriella Tamburro, dbsphd@gmail.com, silvia.comani@fastwebnet.it, jens.haueisen@tu-ilmenau.de, patrique.fiedler@tu-ilmenau.de. "Eyeblink Artifact Dry EEG Datasets". https://figshare.com/articles/dataset/Eyeblink_Artifact_Dry_EEG_Datasets/5537293/1. This deposit is a BIDS conversion of that release (arrays rewritten as BrainVision float32 or BDF; see What was converted).
+Gabriella Tamburro, David B. Stone, Silvia Comani, Jens Haueisen, Patrique Fiedler. "Eyeblink Artifact Dry EEG Datasets". https://figshare.com/articles/dataset/Eyeblink_Artifact_Dry_EEG_Datasets/5537293/1. This deposit is a BIDS conversion of that release (EEGLAB arrays rewritten as BrainVision IEEE float32; see What was converted).
 
 ## Source
 Upstream record: Eyeblink Artifact Dry EEG Datasets, https://doi.org/10.6084/m9.figshare.5537293.v1 (version 1, CC-BY-4.0)

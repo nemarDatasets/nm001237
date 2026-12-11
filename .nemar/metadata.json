@@ -6,16 +6,13 @@
   "methods_description": "Raw EEG was recorded with dry electrodes at 1024 Hz. The upstream EEGLAB .mat structures (data, srate, chanlocs, event) were converted to BrainVision float32 files, with no filtering, resampling, or re-referencing applied.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
-  "authors": {
-    "Gabriella Tamburro": {},
-    "dbsphd@gmail.com": {},
-    "silvia.comani@fastwebnet.it": {},
-    "jens.haueisen@tu-ilmenau.de": {},
-    "patrique.fiedler@tu-ilmenau.de": {},
-    "Silvia Comani": {},
-    "Jens Haueisen": {},
-    "Patrique Fiedler": {}
-  },
+  "authors": [
+    "Gabriella Tamburro",
+    "David B. Stone",
+    "Silvia Comani",
+    "Jens Haueisen",
+    "Patrique Fiedler"
+  ],
   "keywords": [
     {
       "term": "EEG"
