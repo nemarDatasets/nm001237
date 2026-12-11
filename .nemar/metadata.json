@@ -1,13 +1,48 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
+  "title": "Eyeblink Artifact Dry EEG Datasets",
+  "description": "This dataset provides raw dry-electrode EEG recordings from 12 participants containing eyeblink artifacts. The recordings were originally used to train and test an SVM classifier for automatic detection of physiological artifacts. Data were sampled at 1024 Hz and converted to BIDS-EEG in BrainVision format from the original EEGLAB structures.",
+  "methods_description": "Raw EEG was recorded with dry electrodes at 1024 Hz. The upstream EEGLAB .mat structures (data, srate, chanlocs, event) were converted to BrainVision float32 files, with no filtering, resampling, or re-referencing applied.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Gabriella Tamburro": {},
     "dbsphd@gmail.com": {},
     "silvia.comani@fastwebnet.it": {},
     "jens.haueisen@tu-ilmenau.de": {},
-    "patrique.fiedler@tu-ilmenau.de": {}
+    "patrique.fiedler@tu-ilmenau.de": {},
+    "Silvia Comani": {},
+    "Jens Haueisen": {},
+    "Patrique Fiedler": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "dry electrodes"
+    },
+    {
+      "term": "eyeblink artifact"
+    },
+    {
+      "term": "artifact removal"
+    },
+    {
+      "term": "SVM"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Blinking",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001767"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.5537293.v1",
@@ -23,48 +58,30 @@
       "identifier": "https://nemar.org/dataset/nm001237",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.7717/peerj.4380",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
-  "title": "Eyeblink Artifact Dry EEG Datasets",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "1.19 GB (25 files)"
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "description": "A dry-electrode EEG dataset of 12 recordings from 12 participants (about 0.89 h in total, sampled at 1024 Hz) containing eyeblink artifacts. The raw, unprocessed data were originally used to train and test a support vector machine (SVM) classifier for eyeblink artifact detection. This release is a BIDS conversion of the upstream figshare deposit.",
-  "methods_description": "The upstream EEGLAB .mat structures (data, srate, chanlocs, event) were converted to BrainVision files (float32) with a sampling rate of 1024 Hz. Values are in microvolts. No filtering, resampling, or re-referencing was applied.",
-  "keywords": [
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "dry electrodes"
-    },
-    {
-      "term": "eyeblink artifacts"
-    },
-    {
-      "term": "artifact detection"
-    },
-    {
-      "term": "support vector machine"
-    }
-  ],
-  "source_hash": "89c33b27bf920ad938a043c38d61b73d2d4110d19f2cdc5eade30b808eb613fc"
+  "source_hash": "5259f56be2198fdaf0cea79b63f59505614b0c6ae86f910154707f52b19c7593"
 }
