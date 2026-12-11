@@ -13,7 +13,8 @@ This BIDS-EEG dataset contains 12 recordings from 12 subject labels, 0.89 h of d
 Gabriella Tamburro, dbsphd@gmail.com, silvia.comani@fastwebnet.it, jens.haueisen@tu-ilmenau.de, patrique.fiedler@tu-ilmenau.de. "Eyeblink Artifact Dry EEG Datasets". https://figshare.com/articles/dataset/Eyeblink_Artifact_Dry_EEG_Datasets/5537293/1. This deposit is a BIDS conversion of that release (arrays rewritten as BrainVision float32 or BDF; see What was converted).
 
 ## Source
-Upstream record: Eyeblink Artifact Dry EEG Datasets, https://doi.org/10.6084/m9.figshare.5537293.v1 (CC-BY-4.0), retrieved 2026-12-06.
+Upstream record: Eyeblink Artifact Dry EEG Datasets, https://doi.org/10.6084/m9.figshare.5537293.v1 (version 1, CC-BY-4.0)
+Associated publication: https://doi.org/10.7717/peerj.4380, retrieved 2026-12-06.
 Participant count: the 12 subject labels come from the upstream file and folder names; no mapping of labels to participants was added or inferred.
 
 ## What was converted
@@ -25,7 +26,8 @@ Participant count: the 12 subject labels come from the upstream file and folder 
 - No event markers were read from the source files.
 
 ## Ethics
-No ethics statement was found in the source record or its publication. The `EthicsApprovals` field is therefore left out.
+
+From Tamburro et al. (2018, PeerJ, doi:10.7717/peerj.4380): The Comitato Etico per la Ricerca Biomedica of the University "G. d'Annunzio" of Chieti-Pescara (Italy) approved to carry out the study within its facilities (Ethical Application Ref. n. 10-21/05/2015). All participants gave written informed consent prior to participation.
 
 ## What was left out
 The upstream record lists no other files. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
@@ -37,7 +39,7 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars; signal values we
 ## Licence and ethics status (2026-12-06)
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: not stated in the source metadata converted here.
+- Ethics approvals recorded in dataset_description.json (from Tamburro et al., PeerJ 2018, doi:10.7717/peerj.4380): Approved by the Comitato Etico per la Ricerca Biomedica of the University "G. d'Annunzio" of Chieti-Pescara (Ethical Application Ref. n. 10-21/05/2015).
 
 ## At a glance
 

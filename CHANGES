@@ -1,3 +1,9 @@
+1.0.2 2026-12-11
+  - Add root CC-BY-4.0 LICENSE and .gitattributes keeping metadata and NeuralReport files in regular Git.
+  - Replace email strings in Authors with creator names (Tamburro, Comani, Haueisen, Fiedler) and pin SourceDatasets Version (1).
+  - Add associated PeerJ publication DOI (10.7717/peerj.4380) and Comitato Etico Chieti-Pescara approval (Ref. n. 10-21/05/2015).
+  - Generate 4-file regular-Git derivatives/neuralreport/ QC outputs, remove templated wording, and bump Version to 1.0.2.
+
 1.0.1 2026-12-06
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
