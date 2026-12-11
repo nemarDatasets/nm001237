@@ -25,5 +25,6 @@
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "EthicsApprovals": [
     "The Comitato Etico per la Ricerca Biomedica of the University \"G. d'Annunzio\" of Chieti-Pescara (Italy) approved to carry out the study within its facilities (Ethical Application Ref. n. 10-21/05/2015). All participants gave their written informed consent prior to participation in the study."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001237"
 }
