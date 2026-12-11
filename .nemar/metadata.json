@@ -2,19 +2,32 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Eyeblink Artifact Dry EEG Datasets",
-  "description": "Dry-electrode EEG recordings from 12 participants containing eyeblink artifacts, originally released to train and test an SVM classifier for physiological artifact detection. The data are raw (unprocessed) recordings sampled at 1024 Hz with channel locations, totaling about 0.89 hours. This BIDS version converts the original EEGLAB structures to BrainVision format.",
-  "methods_description": "Raw EEG was recorded with dry electrodes at 1024 Hz. The original EEGLAB .mat structures (data, srate, chanlocs, event) were converted to BrainVision IEEE float32 files with no filtering, resampling, or re-referencing. Data are in microvolts.",
+  "description": "Dry-electrode EEG recordings from 12 participants containing eyeblink artifacts, originally collected to train and test an SVM classifier for physiological artifact detection. The release is a BIDS conversion of the figshare deposit, with raw (unprocessed) data and channel locations stored as BrainVision files sampled at 1024 Hz. It totals about 0.89 hours of recording.",
+  "methods_description": "Raw EEG was acquired with dry electrodes at 1024 Hz. The original EEGLAB .mat structures (data, srate, chanlocs, event) were converted to BrainVision format (IEEE float32) with no filtering, resampling, or re-referencing. No event markers were carried over.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
+  "authors": {
+    "Gabriella Tamburro": {},
+    "David B. Stone": {},
+    "Silvia Comani": {},
+    "Jens Haueisen": {},
+    "Patrique Fiedler": {}
+  },
   "keywords": [
     {
       "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "subject_scheme": "MeSH"
     },
     {
-      "term": "dry EEG"
+      "term": "Artifacts",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Blinking",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "dry electrodes"
     },
     {
       "term": "eyeblink artifact"
@@ -23,7 +36,7 @@
       "term": "artifact removal"
     },
     {
-      "term": "support vector machine"
+      "term": "SVM classification"
     }
   ],
   "related_identifiers": [
@@ -66,12 +79,5 @@
     ".vmrk",
     ".yml"
   ],
-  "authors": {
-    "Gabriella Tamburro": {},
-    "David B. Stone": {},
-    "Silvia Comani": {},
-    "Jens Haueisen": {},
-    "Patrique Fiedler": {}
-  },
-  "source_hash": "6ef1258570782b2a93f50117b241f40b6f7d31925e3a49f2169892fa7fcb74f6"
+  "source_hash": "d2a965b0763a8d4dc23d97e423ad536e295ee347252480c949d8ac2401552a98"
 }
